@@ -1,0 +1,206 @@
+:root {
+  --primary: #045d5d;
+  --accent: #ec8d78;
+  --text: #000;
+  --bg: #fff;
+  --gray: #6e7a75;
+}
+
+body {
+  font-family: Calibri, sans-serif;
+  color: var(--text);
+  background-color:#ded4d1; ;
+  font-size: 25px;
+  line-height: 1.6;
+  margin: 0;
+  border: 1px solid #ded4d1;
+  border-radius:12px ;
+}
+
+.container {
+  border: 2px solid rgb(127, 125, 125);
+  background-color:whitesmoke;
+  box-shadow:5px 5px 8px black;
+  border-radius: 12px;
+  
+}
+
+h1 {
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  background-color: #ded4d1;
+  border: 2px dotted #ec8d78;
+  width: 160px;
+  height: 165px;
+  margin:35px auto;
+  border-radius: 350px;
+  box-shadow: 3px 3px 5px #ec8d78;
+}
+
+
+
+
+
+
+/* Navigation list hidden by default */
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: none;              /* hidden initially */
+  flex-direction: column;     /* stack vertically when opened */
+  background-color: #555;
+  position: absolute;
+  top: 3.5rem;                /* below the header */
+  left: 1rem;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: left;
+}
+
+/* When menu is active (we’ll add class via JS) */
+.navbar.active ul {
+  display: flex;
+}
+
+.navbar ul li {
+  margin: 0.5rem 0;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Menu icon on the far right */
+.menu-icon {
+  font-size: 1.8rem;
+  cursor: pointer;
+  
+}
+
+
+.intro h4 {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+.intro h3 {
+  text-align: center;
+  color: var(--gray);
+  margin: 1rem auto;
+  width: 80%;
+}
+
+.p2 {
+  color: var(--primary);
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.li1 {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--primary);
+  margin-bottom: 2rem;
+  list-style: none;
+  padding: 0;
+}
+
+.li1 li {
+  margin: 0.5rem 0;
+}
+
+h2 {
+  font-size: 2rem;
+  color: var(--primary);
+  border-bottom: 2px solid var(--accent);
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+ 
+
+
+.image {
+  width: 700px;
+ 
+  }
+
+.image:hover {
+  transform: scale(1.02);
+}
+
+#resources {
+  background-color: #fdfdfd;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.1);
+}
+
+#resources ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+#resources li {
+  margin-bottom: 12px;
+  font-size: 1.1em;
+}
+
+#resources a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+#resources a:hover {
+  text-decoration: underline;
+}
+
+
+footer {
+  text-align: center;
+  background-color: whitesmoke;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  
+}
+
+footer .socials {
+  margin-top: 0.5rem;
+}
+
+footer .socials a {
+  color: var(--primary);
+  margin: 0 0.8rem;
+  text-decoration: none;
+  
+}
+
+footer .socials a:hover {
+  color: var(--accent);
+}
+
+
+.socials.logo {
+  display: flex;                /* puts them side by side */
+  justify-content: center;      /* centers horizontally */
+  align-items: center;          /* centers vertically */
+  gap: 25px;                    /* space between icons */
+  margin-top: 20px;
+}
+
+.socials.logo a svg {
+  width: 28px;                  /* icon size */
+  height: 28px;
+  fill: rgb(233, 159, 55);                  /* make icons white */
+  transition: 0.3s ease;        /* smooth hover effect */
+}
+
+.socials.logo a svg:hover {
+  fill: #141415;                /* pink hover to match your magenta theme */
+  filter: drop-shadow(0 0 6px #e4dee1);
+}
+
